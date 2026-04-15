@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", system-ui, sans-serif;
+
+  --color-background: #FAFAF9;
+  --color-ink: #1A1A1A;
+  --color-ink-muted: #6B7280;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E7EB;
+
+  --color-accent: #3730a3;
+  --color-accent-light: #e0e7ff;
+
+  --color-positive: #059669;
+  --color-positive-bg: #d1fae5;
+  --color-negative: #DC2626;
+  --color-negative-bg: #fee2e2;
+
+  --color-priority-high: #DC2626;
+  --color-priority-high-bg: #fee2e2;
+  --color-priority-medium: #D97706;
+  --color-priority-medium-bg: #fef3c7;
+  --color-priority-low: #059669;
+  --color-priority-low-bg: #d1fae5;
+
+  --animate-fade-in: fadeIn 0.4s ease-out forwards;
+
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(16px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
